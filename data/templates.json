@@ -1,0 +1,37 @@
+[
+  {
+    "id": "storytelling_hook",
+    "name": "The Narrative Storytelling Hook",
+    "description": "Perfect for personal growth, career journeys, startup pivots, and high-impact business lessons.",
+    "text": "I got fired on a Tuesday.\n\n3 years of hard work, gone in a 10-minute Zoom call.\n\nI was devastated. I felt like a failure.\nBut looking back, it was the best thing that ever happened to me.\n\nHere is what I learned about corporate loyalty:\n\n1. You are replaceable to them, but not to your family.\n2. Your identity is not your job title.\n3. Skill development > Title climbing.\n\nToday, I run my own business with 10 employees. \n\nIf you're going through a tough transition right now, remember: \nEvery exit is an entry somewhere else.\n\nWhat is your biggest career lesson?",
+    "prompt_guidelines": "Start with a short, emotional one-sentence hook (e.g., a surprising statement, shock, or raw emotion). Use frequent line breaks (1-2 sentences per paragraph) to make it highly readable. Contrast a low moment with a high moment or lesson learned. End with a reflective question to drive comments."
+  },
+  {
+    "id": "listicle_cheatsheet",
+    "name": "The Actionable Listicle & Cheat Sheet",
+    "description": "Ideal for tools, resources, tutorials, cheatsheets, and sharing valuable step-by-step guides.",
+    "text": "Most developers spend 4 hours debugging what could be solved in 5 minutes.\n\nHere are 5 hidden Python tools that will save you hundreds of hours:\n\n1. Icecream 🍦\n- Stop using print(). Use ic() for colorful, detailed inspection of variables and execution flow.\n\n2. Rich 🌈\n- Create stunning terminal outputs, tables, and progress bars with a single import.\n\n3. Ruff ⚡\n- An extremely fast Python linter written in Rust. Replaces Black, Flake8, and isort.\n\n4. Pydantic 🛡️\n- Standardizes data validation. Catches typing bugs before they hit production.\n\n5. Poetry 📦\n- Replaces pip and virtual environments. Makes dependency management painless.\n\nSave this post for your next project! 📌\n\nWhich tool are you going to try first?",
+    "prompt_guidelines": "Use a clear, number-based value-driven hook. Structure each item in the list using an emoji, a bold name, and a short bulleted explanation with a sub-bullet. Keep spacing clean. Include a strong call to action to save the post, and ask the audience a specific question."
+  },
+  {
+    "id": "contrarian_angle",
+    "name": "The Contrarian / Debunking Insight",
+    "description": "Designed to challenge industry myths, break conventional wisdom, and trigger healthy debate.",
+    "text": "Unpopular opinion: 'Consistency' is ruining your content strategy.\n\nEvery guru tells you to post every single day.\nSo you do.\nAnd your engagement flatlines.\n\nWhy? Because you are prioritizing frequency over impact.\n\nHere is the truth:\n1 high-quality, deeply researched post per week beats 7 mediocre daily updates. Every single time.\n\nFocus on quality. Focus on deep insights.\nStop feeding the algorithm noise.\n\nDo you agree or disagree?",
+    "prompt_guidelines": "Begin with a bold, controversial statement starting with 'Unpopular opinion:' or 'Stop doing X'. Challenge a widely accepted myth or 'guru advice'. Explain the counter-intuitive reason why it is wrong, present a clear truth or alternative, and end by asking the reader if they agree or disagree."
+  },
+  {
+    "id": "before_after_case_study",
+    "name": "The Before-vs-After Case Study",
+    "description": "Excellent for case studies, business results, product launches, and quantifiable achievements.",
+    "text": "How we helped a client grow from $0 to $50k/month in just 90 days:\n\nNo cold emails.\nNo paid ads.\nNo complex funnels.\n\nJust 1 simple system: Value-first content.\n\nHere is the exact breakdown:\n\nBefore:\n- Spending $3k/mo on agencies with zero leads.\n- Inconsistent, random content.\n- Zero clear call-to-action.\n\nAfter:\n- 14 high-quality inbound leads weekly.\n- Curated content pillars focusing on client pain points.\n- A clear, simple booking flow.\n\nResults speak louder than vanity metrics.\n\nDM me 'GROWTH' if you want the exact checklist we used.",
+    "prompt_guidelines": "Focus on high-impact metrics or a journey. Start with a hook highlighting the starting and ending state (e.g., 'From X to Y'). List what was NOT used (e.g., 'No paid ads') to build curiosity. Use a bulleted 'Before' vs 'After' structure. Conclude with a strong, low-friction lead generation CTA (e.g., 'DM me' or 'Comment below')."
+  },
+  {
+    "id": "framework_how_to",
+    "name": "The Core Framework & Methodology",
+    "description": "Perfect for educational content, teaching a framework, or demonstrating expertise in a subject.",
+    "text": "If you cannot explain your strategy in 3 steps, you do not have one.\n\nHere is the '3-A Framework' I use to solve complex technical problems:\n\n1. Analyze 🔍\n- Break the problem down into its smallest components. Don't look at the whole tower; look at the bricks.\n\n2. Automate 🤖\n- Find the repetitive parts and write simple scripts to handle them. Free up your mental bandwidth.\n\n3. Adapt 📈\n- Review what failed, adjust the parameters, and run it again. Continuous improvement is key.\n\nIt is simple, scalable, and robust.\n\nWhat is your go-to problem-solving strategy?",
+    "prompt_guidelines": "Start with a short, provocative observation about simplicity or efficiency. Introduce a catchy, named framework (e.g., 'the 3-A Framework'). Break it down into clear, numbered steps with distinct emojis, bold verbs, and a quick explanation. Keep the ending simple and engage the audience with a question about their method."
+  }
+]
